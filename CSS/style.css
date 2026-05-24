@@ -1,0 +1,210 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.HEADER{
+    background-color: lightcoral;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+}
+.contact{
+    padding-right: 15px;
+}
+.contact p{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.FOOTER{
+    background-color: lightcoral;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 15px;
+    color: white;
+}
+.logo{
+    padding: 3px;
+}
+.logo img{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.Main_Body{
+    padding: 3px;
+}
+.TopBar{
+    padding: 15px;
+    font-weight: 300;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+}
+.TB{
+    padding: 5px 9px;
+    cursor: pointer;
+}
+.TB:hover{
+    color: lightcoral;
+}
+.FirstQuarter{
+    padding: 5px;
+    border: 3px solid lightcoral;
+    border-radius: 7px;
+    margin-left: 3px;
+    margin-right: 3px;
+}
+.FirstQuarter h4{
+    padding: 2px;
+    margin: 1px;
+}
+.FirstQuarter p{
+    padding: 2px;
+    margin: 1px;
+}
+.SecondQuarter{
+    padding: 5px;
+    border: 3px solid lightcoral;
+    border-radius: 7px;
+    margin-left: 3px;
+    margin-right: 3px;
+    gap: 5px;
+}
+.SecondQuarter h4{
+    padding: 2px;
+    margin: 1px;
+}
+.In1{
+    border: 2px solid black;
+    border-radius: 7px;
+    background-color: lightcoral;
+    color: white;
+    text-align: center;
+    align-items: center;
+}
+.BTN{
+    margin-top: 15px;
+    text-align: center;
+}
+.BTN button{
+    height: 30px;
+    background-color: lightcoral;
+    border-radius: 10px;
+    color: white;
+}
+.In1:hover{
+    box-shadow: 2px 2px 5px gray;
+    transition: 0.2s;
+}
+.In1 p{
+    font-weight: 500;
+}
+.BODY{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.ThirdQuarter{
+    padding: 5px;
+    border: 3px solid lightcoral;
+    border-radius: 7px;
+    margin-left: 3px;
+    margin-right: 3px;
+}
+.ThirdQuarter h4{
+    padding: 2px;
+    margin: 1px;
+}
+.FourthQuarter{
+    padding: 5px;
+    border: 3px solid lightcoral;
+    border-radius: 7px;
+    margin-left: 3px;
+    margin-right: 3px;
+}
+.FourthQuarter h4{
+    padding: 2px;
+    margin: 1px;
+}
+.Sub_Body{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+}
+.big_logo img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.socials{
+    display: flex;
+    flex-direction: column;
+}
+.socials a{
+    color: white;
+}
+.Event{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.BODY2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.Event #eventbtn{
+    height: 30px;
+    background-color: lightcoral;
+    border-radius: 10px;
+    color: white;
+}
+.Event #eventbtn:hover{
+    box-shadow: 2px 2px 5px gray;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.block1{
+    border: solid 2px black;
+    border-radius: 10px;
+    background-color: lightcoral;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+}
+.block2{
+    border: solid 2px black;
+    border-radius: 10px;
+    background-color: lightcoral;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+}
+.block1:hover{
+    box-shadow: 2px 2px 5px gray;
+    transition: 0.2s;
+}
+.block2:hover{
+    box-shadow: 2px 2px 5px gray;
+    transition: 0.2s;
+}
+.blocks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+}

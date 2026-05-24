@@ -1,0 +1,49 @@
+.mainbody{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+}
+.bodycontent{
+    flex: 1;
+}
+.bodycontent h4{
+    margin-bottom: 10px;
+    font-size: 32px;
+    color: lightcoral;
+}
+.bodycontent p{
+    line-height: 1.7;
+    font-weight: 300;
+}
+.imgs img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.credentials{
+    padding: 30px;
+}
+.credentials h4{
+    margin-bottom: 10px;
+    font-size: 32px;
+    color: lightcoral;
+}
+.credentials p{
+    line-height: 1.7;
+    font-weight: 300;
+}
+.impact{
+    padding: 30px;
+}
+.impact h4{
+    margin-bottom: 10px;
+    font-size: 32px;
+    color: lightcoral;
+}
+.impact p{
+    line-height: 1.7;
+    font-weight: 300;
+}

@@ -1,0 +1,31 @@
+.MainBlock{
+    padding: 20px;
+}
+.MainBlock h4{
+    font-size: 32px;
+    color: lightcoral;
+    margin-bottom: 15px;
+}
+.MainBlock p{
+    line-height: 1.7;
+    font-weight: 300;
+}
+.body_1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 20px;
+}
+#happy{
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.conc{
+    margin-top: 40px;
+    text-align: center;
+    font-style: italic;
+    color: gray;
+}
